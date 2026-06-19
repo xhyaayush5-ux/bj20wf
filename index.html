@@ -1,0 +1,1484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ePortfolio for Aayush Chaudhary — CET138 Full Stack Development Assignment 1. Demonstrating HTML, CSS, Bootstrap and JavaScript with five live interactive examples.">
+    <meta name="author" content="Aayush Chaudhary">
+    <meta name="theme-color" content="#2563eb">
+    <title>Aayush Chaudhary | Full Stack Development ePortfolio</title>
+
+    <!-- Google Fonts: Plus Jakarta Sans (headings) + Inter (body) + JetBrains Mono (code) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+    <!-- Highlight.js (Atom One Dark) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/atom-one-dark.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ============================================================
+         SCROLL PROGRESS BAR
+         ============================================================ -->
+    <div id="scrollProgress" aria-hidden="true"></div>
+
+    <!-- ============================================================
+         NAVIGATION
+         ============================================================ -->
+    <nav class="navbar navbar-expand-lg fixed-top" id="mainNav" aria-label="Primary navigation">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#home">
+                <span class="brand-mark" aria-hidden="true">AC</span>
+                <span class="brand-text">Aayush Chaudhary</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+                    aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+                <i class="fa-solid fa-bars" aria-hidden="true"></i>
+            </button>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#fullstack">Full Stack</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#html">HTML</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#css">CSS</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#bootstrap">Bootstrap</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#javascript">JavaScript</a></li>
+                    <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
+                        <button id="themeToggle" class="theme-btn" type="button"
+                                aria-label="Toggle dark mode" title="Toggle dark mode">
+                            <i class="fa-solid fa-moon" aria-hidden="true"></i>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ============================================================
+         HERO
+         ============================================================ -->
+    <header id="home" class="hero">
+        <div class="hero-bg" aria-hidden="true">
+            <span class="hero-blob blob-1"></span>
+            <span class="hero-blob blob-2"></span>
+            <span class="hero-grid"></span>
+        </div>
+        <div class="container position-relative">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-7">
+                    <span class="hero-badge">
+                        <i class="fa-solid fa-graduation-cap me-2" aria-hidden="true"></i>
+                        CET138 &middot; Assignment 1
+                    </span>
+                    <h1 class="hero-title">
+                        Hello, I'm <span class="text-grad">Aayush Chaudhary</span>
+                    </h1>
+                    <p class="hero-id">Student ID: <strong>bj20wf</strong></p>
+                    <h2 class="hero-sub">
+                        I am learning
+                        <span class="type-wrap">
+                            <span id="typewriter"></span><span class="caret" aria-hidden="true">|</span>
+                        </span>
+                    </h2>
+                    <p class="hero-lead">
+                        A junior developer building accessible, responsive and dynamic
+                        web experiences from the ground up. This ePortfolio documents my
+                        journey through the core pillars of modern full stack development
+                        with <strong>five live, hand-built demonstrations</strong>.
+                    </p>
+
+                    <div class="hero-cta">
+                        <a href="#fullstack" class="btn btn-primary-grad">
+                            <i class="fa-solid fa-rocket me-2" aria-hidden="true"></i>Explore Portfolio
+                        </a>
+                        <a href="#javascript" class="btn btn-ghost">
+                            <i class="fa-solid fa-code me-2" aria-hidden="true"></i>See Live Demos
+                        </a>
+                    </div>
+
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <div class="stat-num">5</div>
+                            <div class="stat-label">Core Topics</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-num">5</div>
+                            <div class="stat-label">Live Demos</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-num">100%</div>
+                            <div class="stat-label">Responsive</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-5">
+                    <div class="hero-card" aria-hidden="true">
+                        <div class="hero-card-head">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                            <span class="ms-2 small">portfolio.js</span>
+                        </div>
+<pre class="hero-code"><code><span class="c-key">const</span> <span class="c-var">developer</span> = {
+  <span class="c-prop">name</span>: <span class="c-str">"Aayush Chaudhary"</span>,
+  <span class="c-prop">id</span>:   <span class="c-str">"bj20wf"</span>,
+  <span class="c-prop">role</span>: <span class="c-str">"Full Stack Student"</span>,
+  <span class="c-prop">skills</span>: [
+    <span class="c-str">"HTML5"</span>, <span class="c-str">"CSS3"</span>,
+    <span class="c-str">"Bootstrap"</span>, <span class="c-str">"JavaScript"</span>
+  ],
+  <span class="c-prop">learning</span>: <span class="c-bool">true</span>
+};</code></pre>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <a href="#fullstack" class="scroll-hint" aria-label="Scroll to first section">
+            <span></span>
+        </a>
+    </header>
+
+    <main>
+
+        <!-- ========================================================
+             SECTION 1 — FULL STACK
+             ======================================================== -->
+        <section id="fullstack" class="section">
+            <div class="container">
+                <div class="section-head">
+                    <span class="section-number">01</span>
+                    <h2 class="section-title">Full Stack Development</h2>
+                    <p class="section-sub">Understanding the complete web application lifecycle — from the user's browser to the database server.</p>
+                </div>
+
+                <div class="content-block reveal">
+                    <h3><i class="fa-solid fa-circle-info" aria-hidden="true"></i> Introduction</h3>
+                    <p>
+                        Full Stack Development is the practice of building both the
+                        <strong>client side (frontend)</strong> and the
+                        <strong>server side (backend)</strong> of a web application,
+                        including the database layer that stores its data. A full stack
+                        developer is comfortable moving between the user interface,
+                        application logic and data persistence, allowing them to design
+                        complete features end to end rather than only one slice.
+                    </p>
+                </div>
+
+                <div class="content-block reveal">
+                    <h3><i class="fa-solid fa-book-open" aria-hidden="true"></i> Detailed Explanation</h3>
+                    <p>
+                        Every modern website follows a <em>client–server architecture</em>.
+                        The <strong>client</strong> is the browser running HTML, CSS and
+                        JavaScript. It sends HTTP requests to a <strong>server</strong>,
+                        which executes business logic, talks to a <strong>database</strong>,
+                        and sends back a response — usually JSON or HTML. The frontend
+                        focuses on presentation and interactivity, while the backend
+                        focuses on data, security and rules. Full stack developers tie
+                        these layers together using APIs.
+                    </p>
+                </div>
+
+                <div class="content-block reveal">
+                    <h3><i class="fa-solid fa-lightbulb" aria-hidden="true"></i> Key Concepts</h3>
+                    <div class="row g-4">
+                        <div class="col-md-6 col-xl-3">
+                            <div class="concept-card">
+                                <div class="concept-icon"><i class="fa-solid fa-display" aria-hidden="true"></i></div>
+                                <h4>Frontend</h4>
+                                <p>The visible interface users interact with — built with HTML, CSS and JavaScript.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-xl-3">
+                            <div class="concept-card">
+                                <div class="concept-icon"><i class="fa-solid fa-server" aria-hidden="true"></i></div>
+                                <h4>Backend</h4>
+                                <p>The server-side application that handles logic, authentication and API routes.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-xl-3">
+                            <div class="concept-card">
+                                <div class="concept-icon"><i class="fa-solid fa-database" aria-hidden="true"></i></div>
+                                <h4>Database</h4>
+                                <p>Persistent storage for user data — typically SQL (MySQL) or NoSQL (MongoDB).</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-xl-3">
+                            <div class="concept-card">
+                                <div class="concept-icon"><i class="fa-solid fa-network-wired" aria-hidden="true"></i></div>
+                                <h4>HTTP / API</h4>
+                                <p>The protocol that lets the frontend and backend exchange data via requests.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ============================================
+                     INTERACTIVE DEMO #1
+                     HTTP REQUEST SIMULATOR (Terminal-style)
+                     ============================================ -->
+                <div class="content-block reveal">
+                    <h3><i class="fa-solid fa-terminal" aria-hidden="true"></i> Interactive Demonstration — HTTP Request Simulator</h3>
+                    <p>
+                        Choose an HTTP method, pick an endpoint and click <strong>Send</strong> to watch
+                        a realistic request travel through every layer of the stack. The terminal panel
+                        shows the live request log; the response panel shows the JSON the server returns.
+                    </p>
+
+                    <div class="api-sim" id="apiSim">
+                        <!-- Controls -->
+                        <div class="api-controls">
+                            <div class="api-control">
+                                <label for="apiMethod">Method</label>
+                                <select id="apiMethod" class="api-select" aria-label="HTTP method">
+                                    <option value="GET">GET</option>
+                                    <option value="POST">POST</option>
+                                    <option value="PUT">PUT</option>
+                                    <option value="DELETE">DELETE</option>
+                                </select>
+                            </div>
+                            <div class="api-control api-control-wide">
+                                <label for="apiEndpoint">Endpoint</label>
+                                <select id="apiEndpoint" class="api-select" aria-label="API endpoint">
+                                    <option value="/api/users/1">/api/users/1 — fetch a user</option>
+                                    <option value="/api/products">/api/products — list products</option>
+                                    <option value="/api/orders">/api/orders — list orders</option>
+                                    <option value="/api/auth/login">/api/auth/login — sign in</option>
+                                </select>
+                            </div>
+                            <div class="api-control api-actions">
+                                <button id="apiSendBtn" class="btn btn-primary-grad" type="button">
+                                    <i class="fa-solid fa-paper-plane me-2" aria-hidden="true"></i>Send
+                                </button>
+                                <button id="apiResetBtn" class="btn btn-ghost" type="button">
+                                    <i class="fa-solid fa-rotate-left me-2" aria-hidden="true"></i>Reset
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Pipeline -->
+                        <div class="api-pipeline" id="apiPipeline" aria-label="Request pipeline">
+                            <div class="pipe-node" data-step="1">
+                                <i class="fa-solid fa-user" aria-hidden="true"></i>
+                                <span class="pipe-label">Client</span>
+                            </div>
+                            <div class="pipe-link" data-step="2"></div>
+                            <div class="pipe-node" data-step="3">
+                                <i class="fa-solid fa-laptop-code" aria-hidden="true"></i>
+                                <span class="pipe-label">Frontend</span>
+                            </div>
+                            <div class="pipe-link" data-step="4"></div>
+                            <div class="pipe-node" data-step="5">
+                                <i class="fa-solid fa-server" aria-hidden="true"></i>
+                                <span class="pipe-label">Server</span>
+                            </div>
+                            <div class="pipe-link" data-step="6"></div>
+                            <div class="pipe-node" data-step="7">
+                                <i class="fa-solid fa-database" aria-hidden="true"></i>
+                                <span class="pipe-label">Database</span>
+                            </div>
+                        </div>
+
+                        <!-- Terminal + Response -->
+                        <div class="api-grid">
+                            <div class="api-panel">
+                                <div class="api-panel-head">
+                                    <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+                                    <span class="ms-2">request.log</span>
+                                </div>
+                                <div class="api-log" id="apiLog" aria-live="polite">
+                                    <span class="log-line muted">$ awaiting request…</span>
+                                </div>
+                            </div>
+                            <div class="api-panel">
+                                <div class="api-panel-head">
+                                    <span class="api-status" id="apiStatus">— —</span>
+                                    <span class="ms-auto small">response.json</span>
+                                </div>
+                                <pre class="api-response" id="apiResponse">// click "Send" to fetch data</pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="content-block reveal">
+                    <h3><i class="fa-solid fa-code" aria-hidden="true"></i> Code Example</h3>
+                    <p>A simple frontend-to-backend communication using <code>fetch()</code>:</p>
+                    <div class="code-wrapper">
+<pre><code class="language-javascript">// FRONTEND (in the browser)
+async function loadUser() {
+  try {
+    const response = await fetch('/api/users/1');
+    if (!response.ok) throw new Error('Network error');
+    const user = await response.json();
+    document.getElementById('userName').textContent = user.name;
+  } catch (err) {
+    console.error('Failed to load user:', err);
+  }
+}
+
+// BACKEND (Node.js + Express)
+app.get('/api/users/:id', async (req, res) => {
+  const id = req.params.id;
+  const [rows] = await db.execute(
+    'SELECT id, name FROM users WHERE id = ?', [id]
+  );
+  if (rows.length === 0) return res.status(404).json({ error: 'Not found' });
+  res.json(rows[0]);
+});</code></pre>
+                    </div>
+                </div>
+
+                <div class="content-block reveal">
+                    <h3><i class="fa-solid fa-list-ol" aria-hidden="true"></i> Step-by-Step Explanation</h3>
+                    <ol class="step-list">
+                        <li><strong>Frontend request</strong> — <code>fetch()</code> sends an HTTP GET to <code>/api/users/1</code> without reloading the page.</li>
+                        <li><strong>Response check</strong> — <code>response.ok</code> guards against 404/500 errors before parsing.</li>
+                        <li><strong>JSON parsing</strong> — <code>response.json()</code> converts the response body into a JavaScript object.</li>
+                        <li><strong>DOM update</strong> — <code>textContent</code> safely injects user data without parsing HTML, preventing XSS.</li>
+                        <li><strong>Backend route</strong> — Express defines the URL pattern and reads <code>:id</code> from the request parameters.</li>
+                        <li><strong>Database query</strong> — A parameterised SQL query protects against injection attacks.</li>
+                        <li><strong>JSON response</strong> — The server returns a structured JSON object or a meaningful HTTP error code.</li>
+                    </ol>
+                </div>
+
+                <div class="content-block reveal">
+                    <h3><i class="fa-solid fa-globe" aria-hidden="true"></i> Real-World Application</h3>
+                    <p>
+                        This exact flow powers virtually every modern platform. When you
+                        scroll Instagram, a frontend script fetches posts from a backend
+                        API which queries a database. When you book a flight on Skyscanner,
+                        your search criteria become an HTTP request that hits dozens of
+                        backend services before the cheapest options stream back to your
+                        browser.
+                    </p>
+                </div>
+
+                <div class="content-block reveal">
+                    <div class="reflection">
+                        <h3><i class="fa-solid fa-pen-nib" aria-hidden="true"></i> Reflection — What I Learned</h3>
+                        <p>
+                            Before this module, "full stack" sounded like a buzzword.
+                            Mapping out the request lifecycle — from a button click in
+                            the browser to a row in a database — finally made the web
+                            feel <em>concrete</em>. I now understand that a website is
+                            really a continuous conversation in HTTP, and that a good
+                            developer must think about <strong>data flow, security and
+                            performance</strong> simultaneously, not in isolation.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="content-block reveal">
+                    <h3><i class="fa-solid fa-flag-checkered" aria-hidden="true"></i> Conclusion</h3>
+                    <p>
+                        Full stack development is less about memorising technologies and
+                        more about adopting an <strong>architectural mindset</strong>. Once
+                        the frontend, backend and database are understood as one connected
+                        system, building real products becomes a matter of wiring familiar
+                        layers together cleanly and safely.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================
+             SECTION 2 — HTML
+             ======================================================== -->
+        <section id="html" class="section section-alt">
+            <div class="container">
+                <div class="section-head">
+                    <span class="section-number">02</span>
+                    <h2 class="section-title">HTML — The Structure</h2>
+                    <p class="section-sub">The semantic backbone of every web page.</p>
+                </div>
+
+                <div class="content-block reveal">
+                    <h3><i class="fa-solid fa-circle-info" aria-hidden="true"></i> Introduction</h3>
+                    <p>
+                        <strong>HTML (HyperText Markup Language)</strong> is the standard
+                        language for describing the structure and meaning of content on
+                        the web. Modern HTML5 introduces semantic tags that describe
+                        <em>what</em> content is, not just how it should look, making
+                        sites accessible, SEO-friendly and easier to maintain.
+                    </p>
+                </div>
+
+                <div class="content-block reveal">
+                    <h3><i class="fa-solid fa-book-open" aria-hidden="true"></i> Detailed Explanation</h3>
+                    <p>
+                        An HTML document is a tree of elements wrapped between opening
+                        and closing tags. Tags like <code>&lt;header&gt;</code>,
+                        <code>&lt;main&gt;</code>, <code>&lt;article&gt;</code> and
+                        <code>&lt;footer&gt;</code> give clear meaning to page regions.
+                        Forms collect user input, lists organise items, and tables present
+                        tabular data. Attributes like <code>alt</code>,
+                        <code>aria-label</code> and <code>lang</code> make content
+                        understandable to assistive technologies.
+                    </p>
+                </div>
+
+                <div class="content-block reveal">
+                    <h3><i class="fa-solid fa-lightbulb" aria-hidden="true"></i> Key Concepts</h3>
+                    <div class="row g-4">
+                        <div class="col-md-6 col-xl-3">
+                            <div class="concept-card">
+                                <div class="concept-icon"><i class="fa-solid fa-sitemap" aria-hidden="true"></i></div>
+                                <h4>Document Structure</h4>
+                                <p><code>&lt;!DOCTYPE&gt;</code>, <code>&lt;head&gt;</code>, <code>&lt;body&gt;</code> and metadata.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-xl-3">
+                            <div class="concept-card">
+                                <div class="concept-icon"><i class="fa-solid fa-tags" aria-hidden="true"></i></div>
+                                <h4>Semantic Tags</h4>
+                                <p><code>&lt;nav&gt;</code>, <code>&lt;section&gt;</code>, <code>&lt;article&gt;</code> describe meaning.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-xl-3">
+                            <div class="concept-card">
+                                <div class="concept-icon"><i class="fa-regular fa-keyboard" aria-hidden="true"></i></div>
+                                <h4>Forms</h4>
+                                <p>Inputs, labels, validation and submit handlers for collecting user data.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-xl-3">
+                            <div class="concept-card">
+                                <div class="concept-icon"><i class="fa-solid fa-universal-access" aria-hidden="true"></i></div>
+                                <h4>Accessibility</h4>
+                                <p>ARIA, alt text and logical heading order for inclusive design.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ============================================
+                     INTERACTIVE DEMO #2
+                     SEMANTIC HTML5 INSPECTOR
+                     ============================================ -->
+                <div class="content-block reveal">
+                    <h3><i class="fa-solid fa-magnifying-glass-arrow-right" aria-hidden="true"></i> Interactive Demonstration — Semantic HTML5 Inspector</h3>
+                    <p>
+                        Pick a semantic tag from the dropdown, type a heading and some content,
+                        then press <strong>Inspect Tag</strong>. The panel on the right explains
+                        what the tag is for, generates the matching HTML and shows a small live preview.
+                    </p>
+
+                    <div class="sem-demo" id="semDemo">
+                        <!-- ============ FORM (left) ============ -->
+                        <form class="sem-form" id="semForm" novalidate>
+                            <div class="sem-form-head">
+                                <i class="fa-solid fa-pen-to-square" aria-hidden="true"></i>
+                                <span>Tag Builder</span>
+                            </div>
+
+                            <div class="sem-field">
+                                <label for="semSelect">Semantic tag</label>
+                                <select id="semSelect" class="sem-input">
+                                    <option value="header">&lt;header&gt; — Site / section header</option>
+                                    <option value="nav">&lt;nav&gt; — Navigation links</option>
+                                    <option value="main">&lt;main&gt; — Main content region</option>
+                                    <option value="article" selected>&lt;article&gt; — Self-contained article</option>
+                                    <option value="section">&lt;section&gt; — Thematic section</option>
+                                    <option value="aside">&lt;aside&gt; — Sidebar / related content</option>
+                                    <option value="footer">&lt;footer&gt; — Page / section footer</option>
+                                </select>
+                            </div>
+
+                            <div class="sem-field">
+                                <label for="semHeading">Heading text</label>
+                                <input type="text" id="semHeading" class="sem-input"
+                                       placeholder="e.g. My First Blog Post"
+                                       value="My First Blog Post" maxlength="60">
+                            </div>
+
+                            <div class="sem-field">
+                                <label for="semBody">Inner content</label>
+                                <textarea id="semBody" class="sem-input" rows="3"
+                                          placeholder="Write a short paragraph that will live inside the tag…"
+                                          maxlength="240">A short, self-contained paragraph that explains what this block of content is about.</textarea>
+                            </div>
+
+                            <div class="sem-actions">
+                                <button type="submit" class="btn btn-primary" id="semSubmit">
+                                    <i class="fa-solid fa-wand-magic-sparkles me-2" aria-hidden="true"></i>
+                                    Inspect Tag
+                                </button>
+                                <button type="reset" class="btn btn-outline-secondary" id="semReset">
+                                    <i class="fa-solid fa-rotate-left me-2" aria-hidden="true"></i>
+                                    Reset
+                                </button>
+                            </div>
+                        </form>
+
+                        <!-- ============ INSPECTOR (right) ============ -->
+                        <aside class="sem-info" aria-live="polite">
+                            <div class="sem-info-head">
+                                <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
+                                <span>Inspector</span>
+                            </div>
+                            <h4 id="semTagName">&lt;article&gt;</h4>
+                            <p id="semTagDesc">Fill in the form on the left and press “Inspect Tag” to see the description, the generated HTML and a live preview.</p>
+
+                            <div class="sem-preview" id="semPreview" aria-label="Live preview">
+                                <span class="sem-preview-label">Live preview</span>
+                                <div class="sem-preview-body" id="semPreviewBody">
+                                    <em>Press “Inspect Tag” to render…</em>
+                                </div>
+                            </div>
+
+                            <pre class="sem-code" id="semTagCode">// generated markup appears here</pre>
+                        </aside>
+                    </div>
+                </div>
+
+                <div class="content-block reveal">
+                    <h3><i class="fa-solid fa-code" aria-hidden="true"></i> Code Example</h3>
+                    <div class="code-wrapper">
+<pre><code class="language-html">&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+  &lt;body&gt;
+    &lt;header&gt;
+      &lt;h1&gt;My Blog&lt;/h1&gt;
+      &lt;nav&gt;
+        &lt;a href="/"&gt;Home&lt;/a&gt;
+        &lt;a href="/about"&gt;About&lt;/a&gt;
+      &lt;/nav&gt;
+    &lt;/header&gt;
+
+    &lt;main&gt;
+      &lt;article&gt;
+        &lt;h2&gt;A semantic article&lt;/h2&gt;
+        &lt;p&gt;Self-contained content goes here.&lt;/p&gt;
+      &lt;/article&gt;
+      &lt;aside&gt;
+        &lt;h3&gt;Related posts&lt;/h3&gt;
+      &lt;/aside&gt;
+    &lt;/main&gt;
+
+    &lt;footer&gt;&copy; 2026 Aayush&lt;/footer&gt;
+  &lt;/body&gt;
+&lt;/html&gt;</code></pre>
+                    </div>
+                </div>
+
+                <div class="content-block reveal">
+                    <h3><i class="fa-solid fa-list-ol" aria-hidden="true"></i> Step-by-Step Explanation</h3>
+                    <ol class="step-list">
+                        <li><strong>&lt;header&gt;</strong> — introduces the page or a section; usually contains the logo and primary navigation.</li>
+                        <li><strong>&lt;nav&gt;</strong> — marks a block of navigation links so screen readers can jump straight to it.</li>
+                        <li><strong>&lt;main&gt;</strong> — the unique, central content of the page; there is only one per document.</li>
+                        <li><strong>&lt;article&gt;</strong> — a self-contained block that would still make sense on its own (a blog post, news story, comment).</li>
+                        <li><strong>&lt;section&gt;</strong> — a thematic grouping of content, typically with its own heading.</li>
+                        <li><strong>&lt;aside&gt;</strong> — content that is tangentially related: sidebars, callouts, advertisements.</li>
+                        <li><strong>&lt;footer&gt;</strong> — closes the page or section with metadata: copyright, links, contact info.</li>
+                    </ol>
+                </div>
+
+                <div class="content-block reveal">
+                    <h3><i class="fa-solid fa-globe" aria-hidden="true"></i> Real-World Application</h3>
+                    <p>
+                        Semantic markup is what makes screen readers, search engines and
+                        reader-mode views actually work. News sites such as the BBC and
+                        the Guardian rely on <code>&lt;article&gt;</code>,
+                        <code>&lt;section&gt;</code> and <code>&lt;aside&gt;</code> so that
+                        Google can index headlines correctly and accessibility tools can
+                        announce structure to visually impaired users.
+                    </p>
+                </div>
+
+                <div class="content-block reveal">
+                    <div class="reflection">
+                        <h3><i class="fa-solid fa-pen-nib" aria-hidden="true"></i> Reflection — What I Learned</h3>
+                        <p>
+                            My early HTML was a sea of <code>&lt;div&gt;</code> tags.
+                            Building the Semantic Inspector forced me to <em>justify</em>
+                            every tag I chose, and I now plan structure before styling.
+                            Writing HTML well is the cheapest way to make a website
+                            accessible, performant and SEO friendly — long before any
+                            CSS or JavaScript is added.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="content-block reveal">
+                    <h3><i class="fa-solid fa-flag-checkered" aria-hidden="true"></i> Conclusion</h3>
+                    <p>
+                        HTML is not just markup — it is the contract between content and
+                        meaning. Writing semantic, accessible HTML is the first and most
+                        impactful step in building a high-quality web product.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================
+             SECTION 3 — CSS
+             ======================================================== -->
+        <section id="css" class="section">
+            <div class="container">
+                <div class="section-head">
+                    <span class="section-number">03</span>
+                    <h2 class="section-title">CSS — The Style</h2>
+                    <p class="section-sub">Bringing structure to life with colour, layout and motion.</p>
+                </div>
+
+                <div class="content-block reveal">
+                    <h3><i class="fa-solid fa-circle-info" aria-hidden="true"></i> Introduction</h3>
+                    <p>
+                        <strong>CSS (Cascading Style Sheets)</strong> describes how HTML
+                        elements should be displayed. From colours and typography to
+                        layout, animation and responsive design, CSS is what transforms a
+                        plain document into a polished, branded product.
+                    </p>
+                </div>
+
+                <div class="content-block reveal">
+                    <h3><i class="fa-solid fa-book-open" aria-hidden="true"></i> Detailed Explanation</h3>
+                    <p>
+                        CSS works by selecting HTML elements and applying property values
+                        to them. Modern CSS includes powerful tools like
+                        <strong>Flexbox</strong> for one-dimensional layouts,
+                        <strong>Grid</strong> for two-dimensional ones,
+                        <strong>custom properties (variables)</strong> for theming,
+                        <strong>media queries</strong> for responsiveness, and
+                        <strong>transitions / animations</strong> for delightful motion.
+                    </p>
+                </div>
+
+                <div class="content-block reveal">
+                    <h3><i class="fa-solid fa-lightbulb" aria-hidden="true"></i> Key Concepts</h3>
+                    <div class="row g-4">
+                        <div class="col-md-6 col-xl-3">
+                            <div class="concept-card">
+                                <div class="concept-icon"><i class="fa-solid fa-arrow-pointer" aria-hidden="true"></i></div>
+                                <h4>Selectors</h4>
+                                <p>Target elements by tag, class, ID, attribute or relationship.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-xl-3">
+                            <div class="concept-card">
+                                <div class="concept-icon"><i class="fa-solid fa-palette" aria-hidden="true"></i></div>
+                                <h4>Colours & Type</h4>
+                                <p>Custom properties, web fonts and a consistent visual system.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-xl-3">
+                            <div class="concept-card">
+                                <div class="concept-icon"><i class="fa-solid fa-table-cells" aria-hidden="true"></i></div>
+                                <h4>Flexbox & Grid</h4>
+                                <p>Modern layout engines for any device size or design.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-xl-3">
+                            <div class="concept-card">
+                                <div class="concept-icon"><i class="fa-solid fa-mobile-screen" aria-hidden="true"></i></div>
+                                <h4>Responsive Design</h4>
+                                <p>Media queries and relative units that adapt to every screen.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ============================================
+                     INTERACTIVE DEMO #3
+                     LIVE CSS PROPERTY PLAYGROUND
+                     ============================================ -->
+                <div class="content-block reveal">
+                    <h3><i class="fa-solid fa-sliders" aria-hidden="true"></i> Interactive Demonstration — Live CSS Playground</h3>
+                    <p>
+                        Drag the sliders, pick a colour, and watch a single
+                        <code>div</code> transform in real time. The CSS code on the right
+                        updates as you go — copy it straight into your own project.
+                    </p>
+
+                    <div class="css-play" id="cssPlay">
+                        <!-- Preview pane -->
+                        <div class="css-stage">
+                            <div class="css-box" id="cssBox">Preview</div>
+                        </div>
+
+                        <!-- Controls -->
+                        <div class="css-controls">
+                            <div class="css-control">
+                                <label for="cssRadius">Border radius <output id="outRadius">20</output>px</label>
+                                <input type="range" id="cssRadius" min="0" max="120" value="20">
+                            </div>
+                            <div class="css-control">
+                                <label for="cssShadow">Shadow blur <output id="outShadow">30</output>px</label>
+                                <input type="range" id="cssShadow" min="0" max="80" value="30">
+                            </div>
+                            <div class="css-control">
+                                <label for="cssRotate">Rotate <output id="outRotate">0</output>°</label>
+                                <input type="range" id="cssRotate" min="-180" max="180" value="0">
+                            </div>
+                            <div class="css-control">
+                                <label for="cssAngle">Gradient angle <output id="outAngle">135</output>°</label>
+                                <input type="range" id="cssAngle" min="0" max="360" value="135">
+                            </div>
+                            <div class="css-control css-color-row">
+                                <div class="css-color">
+                                    <label for="cssColor1">From</label>
+                                    <input type="color" id="cssColor1" value="#2563eb">
+                                </div>
+                                <div class="css-color">
+                                    <label for="cssColor2">To</label>
+                                    <input type="color" id="cssColor2" value="#a78bfa">
+                                </div>
+                                <button type="button" id="cssReset" class="btn btn-ghost btn-sm">
+                                    <i class="fa-solid fa-rotate-left me-1" aria-hidden="true"></i>Reset
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Generated CSS -->
+                        <div class="css-output">
+                            <div class="css-output-head">
+                                <i class="fa-solid fa-code" aria-hidden="true"></i>
+                                <span>Generated CSS</span>
+                                <button type="button" id="cssCopy" class="copy-btn copy-btn-inline">
+                                    <i class="fa-regular fa-copy" aria-hidden="true"></i> Copy
+                                </button>
+                            </div>
+<pre class="css-snippet" id="cssSnippet">.box {
+  /* live CSS appears here */
+}</pre>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="content-block reveal">
+                    <h3><i class="fa-solid fa-code" aria-hidden="true"></i> Code Example</h3>
+                    <div class="code-wrapper">
+<pre><code class="language-css">/* 1. Define a global accent colour using a CSS variable */
+:root {
+  --accent: #2563eb;
+  --card-bg: #ffffff;
+  --card-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* 2. Card layout with Flexbox */
+.t-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 1.5rem;
+  background: var(--card-bg);
+  border-top: 4px solid var(--accent);
+  border-radius: 14px;
+  box-shadow: var(--card-shadow);
+  transition: transform .35s ease, box-shadow .35s ease;
+}
+
+/* 3. Hover lift */
+.t-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, .15);
+}
+
+/* 4. Responsive grid without media queries */
+.theme-cards {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+}</code></pre>
+                    </div>
+                </div>
+
+                <div class="content-block reveal">
+                    <h3><i class="fa-solid fa-list-ol" aria-hidden="true"></i> Step-by-Step Explanation</h3>
+                    <ol class="step-list">
+                        <li><strong>CSS variables</strong> in <code>:root</code> can be updated by JavaScript to retheme the whole page instantly.</li>
+                        <li><strong>Flexbox</strong> centres the icon, title and subtitle with zero positioning maths.</li>
+                        <li><strong>Box-shadow</strong> and a coloured <code>border-top</code> add depth and visual hierarchy.</li>
+                        <li><strong>transition</strong> declares which properties animate smoothly when their value changes.</li>
+                        <li><strong>:hover</strong> lifts the card with a hardware-accelerated <code>translateY(-8px)</code>.</li>
+                        <li><strong>CSS Grid</strong> with <code>auto-fit / minmax</code> creates a layout that responds to any width without media queries.</li>
+                    </ol>
+                </div>
+
+                <div class="content-block reveal">
+                    <h3><i class="fa-solid fa-globe" aria-hidden="true"></i> Real-World Application</h3>
+                    <p>
+                        Every brand you recognise — from Apple to Spotify — relies on
+                        modern CSS techniques like variables, Grid and animations to
+                        deliver a fast, consistent, responsive experience across phones,
+                        tablets and desktops. Learning CSS variables in particular is what
+                        makes large-scale design systems and dark modes possible.
+                    </p>
+                </div>
+
+                <div class="content-block reveal">
+                    <div class="reflection">
+                        <h3><i class="fa-solid fa-pen-nib" aria-hidden="true"></i> Reflection — What I Learned</h3>
+                        <p>
+                            CSS used to feel unpredictable. Building the live playground
+                            taught me that every visual effect is just a measurable value
+                            — a number, an angle, a colour stop. Once I started thinking
+                            of CSS as a programmable system rather than decoration,
+                            building polished interfaces became dramatically easier.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="content-block reveal">
+                    <h3><i class="fa-solid fa-flag-checkered" aria-hidden="true"></i> Conclusion</h3>
+                    <p>
+                        CSS is the bridge between content and experience. With variables,
+                        modern layout and motion, a developer can build polished,
+                        accessible, theme-able interfaces without any external libraries.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================
+             SECTION 4 — BOOTSTRAP
+             ======================================================== -->
+        <section id="bootstrap" class="section section-alt">
+            <div class="container">
+                <div class="section-head">
+                    <span class="section-number">04</span>
+                    <h2 class="section-title">Bootstrap Framework</h2>
+                    <p class="section-sub">A mobile-first toolkit for building responsive interfaces fast.</p>
+                </div>
+
+                <div class="content-block reveal">
+                    <h3><i class="fa-solid fa-circle-info" aria-hidden="true"></i> Introduction</h3>
+                    <p>
+                        <strong>Bootstrap 5</strong> is the world's most popular open-source
+                        front-end framework. It provides a 12-column responsive grid, a
+                        huge library of utility classes, and pre-built components like
+                        navbars, modals and cards — all without depending on jQuery.
+                    </p>
+                </div>
+
+                <div class="content-block reveal">
+                    <h3><i class="fa-solid fa-book-open" aria-hidden="true"></i> Detailed Explanation</h3>
+                    <p>
+                        Bootstrap follows a <em>mobile-first</em> philosophy. Base styles
+                        target small screens, and additional classes layer in behaviour at
+                        larger breakpoints (<code>sm</code>, <code>md</code>,
+                        <code>lg</code>, <code>xl</code>, <code>xxl</code>). Combined with
+                        utility classes for spacing, flex, text and colour, developers can
+                        prototype production-ready layouts in minutes instead of hours.
+                    </p>
+                </div>
+
+                <div class="content-block reveal">
+                    <h3><i class="fa-solid fa-lightbulb" aria-hidden="true"></i> Key Concepts</h3>
+                    <div class="row g-4">
+                        <div class="col-md-6 col-xl-3">
+                            <div class="concept-card">
+                                <div class="concept-icon"><i class="fa-solid fa-border-all" aria-hidden="true"></i></div>
+                                <h4>Grid System</h4>
+                                <p>12 flexible columns, 5 breakpoints, fluid containers.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-xl-3">
+                            <div class="concept-card">
+                                <div class="concept-icon"><i class="fa-solid fa-cubes" aria-hidden="true"></i></div>
+                                <h4>Components</h4>
+                                <p>Navbars, cards, modals, alerts, dropdowns, toasts.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-xl-3">
+                            <div class="concept-card">
+                                <div class="concept-icon"><i class="fa-solid fa-wrench" aria-hidden="true"></i></div>
+                                <h4>Utility Classes</h4>
+                                <p>Spacing, display, flex, text, colour — composable styling.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-xl-3">
+                            <div class="concept-card">
+                                <div class="concept-icon"><i class="fa-solid fa-mobile-button" aria-hidden="true"></i></div>
+                                <h4>Mobile-First</h4>
+                                <p>Base styles apply everywhere; bigger screens layer in extras.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ============================================
+                     INTERACTIVE DEMO #4
+                     BOOTSTRAP COMPONENT SHOWCASE + GRID VISUALIZER
+                     ============================================ -->
+                <div class="content-block reveal">
+                    <h3><i class="fa-solid fa-cubes-stacked" aria-hidden="true"></i> Interactive Demonstration — Live Component Showcase</h3>
+                    <p>
+                        Five real Bootstrap components, all powered by Bootstrap's official
+                        JavaScript bundle. Click the tabs to switch between them, then play
+                        with the <strong>Grid Visualizer</strong> at the bottom to see how
+                        the 12-column system behaves at every breakpoint.
+                    </p>
+
+                    <ul class="nav nav-pills bs-tabs mb-3" role="tablist">
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link active" data-bs-toggle="pill" data-bs-target="#tabModal" type="button" role="tab">
+                                <i class="fa-solid fa-window-restore me-2" aria-hidden="true"></i>Modal
+                            </button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" data-bs-toggle="pill" data-bs-target="#tabToast" type="button" role="tab">
+                                <i class="fa-solid fa-bell me-2" aria-hidden="true"></i>Toast
+                            </button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" data-bs-toggle="pill" data-bs-target="#tabAccordion" type="button" role="tab">
+                                <i class="fa-solid fa-bars-staggered me-2" aria-hidden="true"></i>Accordion
+                            </button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" data-bs-toggle="pill" data-bs-target="#tabCarousel" type="button" role="tab">
+                                <i class="fa-solid fa-images me-2" aria-hidden="true"></i>Carousel
+                            </button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" data-bs-toggle="pill" data-bs-target="#tabProgress" type="button" role="tab">
+                                <i class="fa-solid fa-chart-line me-2" aria-hidden="true"></i>Progress
+                            </button>
+                        </li>
+                    </ul>
+
+                    <div class="tab-content bs-tab-content">
+                        <!-- MODAL -->
+                        <div class="tab-pane fade show active" id="tabModal" role="tabpanel">
+                            <p>Bootstrap modals are accessible dialogs that trap focus and dim the rest of the page.</p>
+                            <button type="button" class="btn btn-primary-grad" data-bs-toggle="modal" data-bs-target="#demoModal">
+                                <i class="fa-solid fa-arrow-up-right-from-square me-2" aria-hidden="true"></i>Open Modal
+                            </button>
+                        </div>
+
+                        <!-- TOAST -->
+                        <div class="tab-pane fade" id="tabToast" role="tabpanel">
+                            <p>Toasts are non-blocking notifications — perfect for "Saved!", "New message", etc.</p>
+                            <button id="toastBtn" type="button" class="btn btn-primary-grad">
+                                <i class="fa-solid fa-paper-plane me-2" aria-hidden="true"></i>Trigger Toast
+                            </button>
+                        </div>
+
+                        <!-- ACCORDION -->
+                        <div class="tab-pane fade" id="tabAccordion" role="tabpanel">
+                            <div class="accordion" id="demoAccordion">
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header">
+                                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#acc1">
+                                            What is Bootstrap's grid system?
+                                        </button>
+                                    </h2>
+                                    <div id="acc1" class="accordion-collapse collapse show" data-bs-parent="#demoAccordion">
+                                        <div class="accordion-body">A 12-column flexbox-based layout system with 5 breakpoints (sm, md, lg, xl, xxl).</div>
+                                    </div>
+                                </div>
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acc2">
+                                            Do I need jQuery for Bootstrap 5?
+                                        </button>
+                                    </h2>
+                                    <div id="acc2" class="accordion-collapse collapse" data-bs-parent="#demoAccordion">
+                                        <div class="accordion-body">No. Bootstrap 5 dropped jQuery and uses vanilla JavaScript ES6 modules.</div>
+                                    </div>
+                                </div>
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acc3">
+                                            Can I customise Bootstrap's colours?
+                                        </button>
+                                    </h2>
+                                    <div id="acc3" class="accordion-collapse collapse" data-bs-parent="#demoAccordion">
+                                        <div class="accordion-body">Yes — override its Sass variables or its CSS custom properties before importing.</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- CAROUSEL -->
+                        <div class="tab-pane fade" id="tabCarousel" role="tabpanel">
+                            <div id="demoCarousel" class="carousel slide bs-carousel" data-bs-ride="carousel">
+                                <div class="carousel-indicators">
+                                    <button type="button" data-bs-target="#demoCarousel" data-bs-slide-to="0" class="active" aria-label="Slide 1"></button>
+                                    <button type="button" data-bs-target="#demoCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                                    <button type="button" data-bs-target="#demoCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                                </div>
+                                <div class="carousel-inner">
+                                    <div class="carousel-item active">
+                                        <div class="carousel-slide slide-1">
+                                            <i class="fa-solid fa-rocket"></i>
+                                            <h4>Build Faster</h4>
+                                            <p>Pre-built components save hours per project.</p>
+                                        </div>
+                                    </div>
+                                    <div class="carousel-item">
+                                        <div class="carousel-slide slide-2">
+                                            <i class="fa-solid fa-mobile-screen"></i>
+                                            <h4>Mobile First</h4>
+                                            <p>Designed for tiny screens up to huge desktops.</p>
+                                        </div>
+                                    </div>
+                                    <div class="carousel-item">
+                                        <div class="carousel-slide slide-3">
+                                            <i class="fa-solid fa-universal-access"></i>
+                                            <h4>Accessible</h4>
+                                            <p>Sensible ARIA defaults baked into every widget.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <button class="carousel-control-prev" type="button" data-bs-target="#demoCarousel" data-bs-slide="prev">
+                                    <span class="carousel-control-prev-icon"></span><span class="visually-hidden">Previous</span>
+                                </button>
+                                <button class="carousel-control-next" type="button" data-bs-target="#demoCarousel" data-bs-slide="next">
+                                    <span class="carousel-control-next-icon"></span><span class="visually-hidden">Next</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- PROGRESS -->
+                        <div class="tab-pane fade" id="tabProgress" role="tabpanel">
+                            <p>Drag the slider to update Bootstrap's <code>.progress-bar</code> in real time.</p>
+                            <label for="progRange" class="form-label">Progress: <strong id="progValue">42</strong>%</label>
+                            <input type="range" id="progRange" class="form-range mb-3" min="0" max="100" value="42">
+                            <div class="progress" style="height: 22px;">
+                                <div id="progBar" class="progress-bar progress-bar-striped progress-bar-animated"
+                                     role="progressbar" style="width: 42%; background: linear-gradient(135deg, var(--accent), #6366f1);"
+                                     aria-valuenow="42" aria-valuemin="0" aria-valuemax="100">42%</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ===== GRID VISUALIZER ===== -->
+                    <div class="grid-vis mt-5" id="gridVis">
+                        <div class="grid-vis-head">
+                            <h4><i class="fa-solid fa-border-all me-2" aria-hidden="true"></i>12-Column Grid Visualizer</h4>
+                            <div class="grid-vis-controls">
+                                <label for="gridCols">Column span: <strong id="gridColsVal">4</strong></label>
+                                <input type="range" id="gridCols" min="1" max="12" value="4">
+                            </div>
+                        </div>
+                        <div class="grid-vis-row" id="gridVisRow" aria-live="polite">
+                            <!-- columns injected by JS -->
+                        </div>
+                        <div class="grid-vis-code">
+                            <code id="gridVisCode">&lt;div class="col-12 col-md-4"&gt;…&lt;/div&gt;</code>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bootstrap Modal (kept outside the tabs for cleanliness) -->
+                <div class="modal fade" id="demoModal" tabindex="-1" aria-hidden="true">
+                    <div class="modal-dialog modal-dialog-centered">
+                        <div class="modal-content">
+                            <div class="modal-header">
+                                <h5 class="modal-title"><i class="fa-solid fa-circle-info me-2 text-primary" aria-hidden="true"></i>Bootstrap Modal</h5>
+                                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                            </div>
+                            <div class="modal-body">
+                                This dialog is a real Bootstrap component — accessible, focus-trapped and built with zero custom JavaScript.
+                            </div>
+                            <div class="modal-footer">
+                                <button type="button" class="btn btn-ghost" data-bs-dismiss="modal">Close</button>
+                                <button type="button" class="btn btn-primary-grad">Got it</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Toast container -->
+                <div class="toast-container position-fixed bottom-0 end-0 p-3" style="z-index: 1900;">
+                    <div id="demoToast" class="toast" role="alert" aria-live="assertive" aria-atomic="true">
+                        <div class="toast-header">
+                            <i class="fa-solid fa-bell me-2 text-primary" aria-hidden="true"></i>
+                            <strong class="me-auto">Notification</strong>
+                            <small>just now</small>
+                            <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close"></button>
+                        </div>
+                        <div class="toast-body">Hello from Bootstrap! This toast was launched with vanilla JS.</div>
+                    </div>
+                </div>
+
+                <div class="content-block reveal">
+                    <h3><i class="fa-solid fa-code" aria-hidden="true"></i> Code Example</h3>
+                    <div class="code-wrapper">
+<pre><code class="language-html">&lt;!-- Trigger button --&gt;
+&lt;button class="btn btn-primary"
+        data-bs-toggle="modal"
+        data-bs-target="#demoModal"&gt;
+  Open Modal
+&lt;/button&gt;
+
+&lt;!-- Modal markup --&gt;
+&lt;div class="modal fade" id="demoModal" tabindex="-1"&gt;
+  &lt;div class="modal-dialog modal-dialog-centered"&gt;
+    &lt;div class="modal-content"&gt;
+      &lt;div class="modal-header"&gt;
+        &lt;h5 class="modal-title"&gt;Hello&lt;/h5&gt;
+        &lt;button class="btn-close" data-bs-dismiss="modal"&gt;&lt;/button&gt;
+      &lt;/div&gt;
+      &lt;div class="modal-body"&gt;Content goes here.&lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+                    </div>
+                </div>
+
+                <div class="content-block reveal">
+                    <h3><i class="fa-solid fa-list-ol" aria-hidden="true"></i> Step-by-Step Explanation</h3>
+                    <ol class="step-list">
+                        <li><strong>data-bs-toggle</strong> — declarative attribute that wires up Bootstrap behaviour without writing JS.</li>
+                        <li><strong>data-bs-target</strong> — points to the element to open / close by selector.</li>
+                        <li><strong>.modal / .modal-dialog</strong> — Bootstrap-styled, accessible dialog with focus trap and ESC to close.</li>
+                        <li><strong>.toast</strong> — needs <code>new bootstrap.Toast(el).show()</code> to fire programmatically.</li>
+                        <li><strong>.accordion</strong> — uses <code>data-bs-parent</code> to make sibling items mutually exclusive.</li>
+                        <li><strong>.row / .col-*</strong> — the 12-column responsive grid behind the visualiser above.</li>
+                    </ol>
+                </div>
+
+                <div class="content-block reveal">
+                    <h3><i class="fa-solid fa-globe" aria-hidden="true"></i> Real-World Application</h3>
+                    <p>
+                        Bootstrap is the backbone of countless dashboards, admin panels,
+                        marketing sites and e-commerce stores because it delivers a
+                        consistent, accessible UI faster than building from scratch. Many
+                        large companies — including NASA, Spotify and Vogue — have used
+                        Bootstrap in production. For students and freelance developers, it
+                        removes hours of repetitive layout work from every project.
+                    </p>
+                </div>
+
+                <div class="content-block reveal">
+                    <div class="reflection">
+                        <h3><i class="fa-solid fa-pen-nib" aria-hidden="true"></i> Reflection — What I Learned</h3>
+                        <p>
+                            I initially worried Bootstrap would make my sites look
+                            generic, but I quickly realised the framework is a
+                            <em>starting point</em>, not a ceiling. Wiring up real modals,
+                            toasts and accordions taught me how declarative APIs
+                            (<code>data-bs-*</code> attributes) cut down on JavaScript and
+                            keep behaviour close to the markup.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="content-block reveal">
+                    <h3><i class="fa-solid fa-flag-checkered" aria-hidden="true"></i> Conclusion</h3>
+                    <p>
+                        Bootstrap accelerates development without compromising on
+                        responsiveness or accessibility. Combined with custom CSS for
+                        branding, it forms a powerful base for any modern site.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================
+             SECTION 5 — JAVASCRIPT
+             ======================================================== -->
+        <section id="javascript" class="section">
+            <div class="container">
+                <div class="section-head">
+                    <span class="section-number">05</span>
+                    <h2 class="section-title">JavaScript — The Behaviour</h2>
+                    <p class="section-sub">Turning static pages into interactive applications.</p>
+                </div>
+
+                <div class="content-block reveal">
+                    <h3><i class="fa-solid fa-circle-info" aria-hidden="true"></i> Introduction</h3>
+                    <p>
+                        <strong>JavaScript</strong> is the programming language of the
+                        web. It runs directly in every browser and is what makes pages
+                        interactive — handling clicks, validating forms, fetching data
+                        and updating the screen without a refresh.
+                    </p>
+                </div>
+
+                <div class="content-block reveal">
+                    <h3><i class="fa-solid fa-book-open" aria-hidden="true"></i> Detailed Explanation</h3>
+                    <p>
+                        Core JavaScript covers <strong>variables</strong>
+                        (<code>let</code>, <code>const</code>),
+                        <strong>functions</strong>, <strong>conditions</strong>,
+                        <strong>loops</strong>, <strong>arrays</strong> and
+                        <strong>objects</strong>. On top of that, the browser exposes
+                        the <strong>Document Object Model (DOM)</strong>, which
+                        JavaScript can read and modify in real time, plus APIs such as
+                        <code>localStorage</code>, <code>fetch</code> and
+                        <code>Canvas</code> that power richer applications.
+                    </p>
+                </div>
+
+                <div class="content-block reveal">
+                    <h3><i class="fa-solid fa-lightbulb" aria-hidden="true"></i> Key Concepts</h3>
+                    <div class="row g-4">
+                        <div class="col-md-6 col-xl-3">
+                            <div class="concept-card">
+                                <div class="concept-icon"><i class="fa-solid fa-box" aria-hidden="true"></i></div>
+                                <h4>Variables & Types</h4>
+                                <p><code>const</code>, <code>let</code>, strings, numbers, arrays, objects.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-xl-3">
+                            <div class="concept-card">
+                                <div class="concept-icon"><i class="fa-solid fa-gears" aria-hidden="true"></i></div>
+                                <h4>Functions & Logic</h4>
+                                <p>Reusable blocks, conditions, loops and array methods.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-xl-3">
+                            <div class="concept-card">
+                                <div class="concept-icon"><i class="fa-solid fa-hand-pointer" aria-hidden="true"></i></div>
+                                <h4>DOM & Events</h4>
+                                <p>Select, modify and react to user actions on the page.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-xl-3">
+                            <div class="concept-card">
+                                <div class="concept-icon"><i class="fa-solid fa-floppy-disk" aria-hidden="true"></i></div>
+                                <h4>LocalStorage</h4>
+                                <p>Persist data in the browser between page reloads.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ============================================
+                     INTERACTIVE DEMO #5
+                     JS MINI-APPS HUB (Quiz / Calculator / Stopwatch)
+                     ============================================ -->
+                <div class="content-block reveal">
+                    <h3><i class="fa-solid fa-puzzle-piece" aria-hidden="true"></i> Interactive Demonstration — JavaScript Mini-Apps Hub</h3>
+                    <p>
+                        Three hand-built mini-apps — no libraries, just vanilla JavaScript.
+                        Each demonstrates a different pillar of the language:
+                        <strong>state &amp; rendering</strong> (Quiz),
+                        <strong>event handling &amp; keyboard input</strong> (Calculator),
+                        and <strong>timers &amp; arrays</strong> (Stopwatch).
+                    </p>
+
+                    <div class="js-hub">
+                        <div class="js-hub-nav" role="tablist" aria-label="Mini-apps">
+                            <button class="js-tab active" data-target="appQuiz" role="tab" aria-selected="true">
+                                <i class="fa-solid fa-circle-question me-2" aria-hidden="true"></i>Quiz
+                            </button>
+                            <button class="js-tab" data-target="appCalc" role="tab" aria-selected="false">
+                                <i class="fa-solid fa-calculator me-2" aria-hidden="true"></i>Calculator
+                            </button>
+                            <button class="js-tab" data-target="appWatch" role="tab" aria-selected="false">
+                                <i class="fa-solid fa-stopwatch me-2" aria-hidden="true"></i>Stopwatch
+                            </button>
+                        </div>
+
+                        <!-- ============ QUIZ APP ============ -->
+                        <div class="js-app active" id="appQuiz" role="tabpanel">
+                            <div class="quiz-head">
+                                <span class="quiz-progress">
+                                    Question <strong id="quizQNum">1</strong> / <strong id="quizQTotal">5</strong>
+                                </span>
+                                <span class="quiz-score">
+                                    <i class="fa-solid fa-trophy me-1" aria-hidden="true"></i>
+                                    Score: <strong id="quizScore">0</strong>
+                                </span>
+                            </div>
+                            <div class="quiz-bar"><div id="quizBar" style="width:20%"></div></div>
+                            <h4 id="quizQuestion" class="quiz-q">Loading…</h4>
+                            <div id="quizOptions" class="quiz-options"></div>
+                            <div id="quizFeedback" class="quiz-feedback" hidden></div>
+                            <div class="quiz-actions">
+                                <button id="quizNextBtn" class="btn btn-primary-grad" type="button" hidden>
+                                    Next <i class="fa-solid fa-arrow-right ms-2" aria-hidden="true"></i>
+                                </button>
+                                <button id="quizRestartBtn" class="btn btn-ghost" type="button">
+                                    <i class="fa-solid fa-rotate-left me-2" aria-hidden="true"></i>Restart
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- ============ CALCULATOR APP ============ -->
+                        <div class="js-app" id="appCalc" role="tabpanel">
+                            <div class="calc">
+                                <div class="calc-screen">
+                                    <div class="calc-expr" id="calcExpr">&nbsp;</div>
+                                    <div class="calc-result" id="calcResult">0</div>
+                                </div>
+                                <div class="calc-keys" id="calcKeys">
+                                    <button data-act="clear"  class="calc-key wide func">AC</button>
+                                    <button data-act="back"   class="calc-key func"><i class="fa-solid fa-delete-left" aria-hidden="true"></i></button>
+                                    <button data-val="/"      class="calc-key op">÷</button>
+
+                                    <button data-val="7"      class="calc-key">7</button>
+                                    <button data-val="8"      class="calc-key">8</button>
+                                    <button data-val="9"      class="calc-key">9</button>
+                                    <button data-val="*"      class="calc-key op">×</button>
+
+                                    <button data-val="4"      class="calc-key">4</button>
+                                    <button data-val="5"      class="calc-key">5</button>
+                                    <button data-val="6"      class="calc-key">6</button>
+                                    <button data-val="-"      class="calc-key op">−</button>
+
+                                    <button data-val="1"      class="calc-key">1</button>
+                                    <button data-val="2"      class="calc-key">2</button>
+                                    <button data-val="3"      class="calc-key">3</button>
+                                    <button data-val="+"      class="calc-key op">+</button>
+
+                                    <button data-val="0"      class="calc-key wide">0</button>
+                                    <button data-val="."      class="calc-key">.</button>
+                                    <button data-act="equals" class="calc-key equals">=</button>
+                                </div>
+                                <p class="calc-hint">
+                                    <i class="fa-regular fa-keyboard me-2" aria-hidden="true"></i>
+                                    Tip: use your physical keyboard too — digits, <kbd>+</kbd>, <kbd>−</kbd>, <kbd>×</kbd>, <kbd>÷</kbd>, <kbd>Enter</kbd>, <kbd>Backspace</kbd>.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- ============ STOPWATCH APP ============ -->
+                        <div class="js-app" id="appWatch" role="tabpanel">
+                            <div class="watch">
+                                <div class="watch-display" id="watchDisplay">00:00.<span class="watch-ms" id="watchMs">00</span></div>
+                                <div class="watch-controls">
+                                    <button id="watchStart" class="btn btn-primary-grad" type="button">
+                                        <i class="fa-solid fa-play me-2" aria-hidden="true"></i>Start
+                                    </button>
+                                    <button id="watchLap" class="btn btn-ghost" type="button" disabled>
+                                        <i class="fa-solid fa-flag me-2" aria-hidden="true"></i>Lap
+                                    </button>
+                                    <button id="watchReset" class="btn btn-ghost" type="button">
+                                        <i class="fa-solid fa-rotate-left me-2" aria-hidden="true"></i>Reset
+                                    </button>
+                                </div>
+                                <ol class="watch-laps" id="watchLaps" aria-live="polite"></ol>
+                                <p class="watch-empty" id="watchEmpty">No laps yet — press <strong>Start</strong>, then <strong>Lap</strong>.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="content-block reveal">
+                    <h3><i class="fa-solid fa-code" aria-hidden="true"></i> Code Example — The Quiz Engine</h3>
+                    <div class="code-wrapper">
+<pre><code class="language-javascript">// 1. State — a single source of truth
+const state = { idx: 0, score: 0, locked: false };
+
+// 2. Data — questions live in one array of plain objects
+const QUESTIONS = [
+  { q: 'Which tag is semantic?', options: ['div','article','span','b'], answer: 1 },
+  { q: 'CSS property for spacing inside an element?', options: ['margin','padding','border','gap'], answer: 1 },
+  // …more
+];
+
+// 3. Render — rebuild the DOM from current state (pure function style)
+function render() {
+  const q = QUESTIONS[state.idx];
+  questionEl.textContent = q.q;
+  optionsEl.innerHTML = '';
+  q.options.forEach((opt, i) =&gt; {
+    const b = document.createElement('button');
+    b.textContent = opt;
+    b.addEventListener('click', () =&gt; choose(i));
+    optionsEl.appendChild(b);
+  });
+}
+
+// 4. Behaviour — user input mutates state, then re-renders
+function choose(i) {
+  if (state.locked) return;
+  state.locked = true;
+  if (i === QUESTIONS[state.idx].answer) state.score++;
+  showFeedback(i);
+}</code></pre>
+                    </div>
+                </div>
+
+                <div class="content-block reveal">
+                    <h3><i class="fa-solid fa-list-ol" aria-hidden="true"></i> Step-by-Step Explanation</h3>
+                    <ol class="step-list">
+                        <li><strong>State object</strong> — keeping the question index, score and a <code>locked</code> flag in one place makes the app predictable.</li>
+                        <li><strong>Data array</strong> — questions are plain objects, so adding or editing content never touches the rendering code.</li>
+                        <li><strong>render()</strong> — a single function rebuilds the UI from current state, mirroring how React works under the hood.</li>
+                        <li><strong>Event delegation</strong> — each option button gets a <code>click</code> listener that calls <code>choose(i)</code>.</li>
+                        <li><strong>Locking</strong> — preventing double-clicks while feedback is showing is a common UX bug fix.</li>
+                        <li><strong>Calculator</strong> — uses <code>data-*</code> attributes + one delegated listener instead of 17 separate handlers.</li>
+                        <li><strong>Stopwatch</strong> — relies on <code>performance.now()</code> for millisecond accuracy that <code>setInterval</code> alone can't guarantee.</li>
+                    </ol>
+                </div>
+
+                <div class="content-block reveal">
+                    <h3><i class="fa-solid fa-globe" aria-hidden="true"></i> Real-World Application</h3>
+                    <p>
+                        The pattern <em>state → render → event → update</em> shown in the
+                        Quiz app is the foundation of every JavaScript framework, including
+                        React, Vue and Angular. Even without a framework, this approach is
+                        enough to build shopping carts, dashboards, chat widgets and most
+                        interactive features you see online.
+                    </p>
+                </div>
+
+                <div class="content-block reveal">
+                    <div class="reflection">
+                        <h3><i class="fa-solid fa-pen-nib" aria-hidden="true"></i> Reflection — What I Learned</h3>
+                        <p>
+                            Building three small apps was more educational than building
+                            one big one. The Quiz taught me state management, the
+                            Calculator taught me event delegation and keyboard handling,
+                            and the Stopwatch taught me why
+                            <code>performance.now()</code> is the right clock for timing.
+                            Together they make the same lesson visible from three angles —
+                            user input drives state, state drives the UI.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="content-block reveal">
+                    <h3><i class="fa-solid fa-flag-checkered" aria-hidden="true"></i> Conclusion</h3>
+                    <p>
+                        Mastering JavaScript fundamentals — variables, functions, the DOM,
+                        events and timers — unlocks the ability to build real, interactive
+                        products. Everything else, from React to Node.js, is built on top
+                        of these basics.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ============================================================
+         FOOTER
+         ============================================================ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row align-items-center gy-4">
+                <div class="col-md-6">
+                    <h4 class="footer-brand">Aayush Chaudhary</h4>
+                    <p class="mb-1">Student ID: <strong>bj20wf</strong></p>
+                    <p class="mb-0 small">CET138 — Full Stack Development &middot; Assignment 1</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <p class="mb-0 small text-muted-theme">
+                        Built with HTML5, CSS3, Bootstrap 5 &amp; Vanilla JavaScript &middot; &copy; 2026
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to top -->
+    <button id="backToTop" class="back-to-top" type="button" aria-label="Back to top">
+        <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
